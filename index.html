@@ -1,73 +1,177 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-S5638GKE0W"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      
-      gtag('config', 'G-S5638GKE0W');
-    </script>
-    <title>F&#237;sica Online</title>
-    <link rel="stylesheet" href="styles/header.css">
-    <link rel="stylesheet" href="styles/body.css">
-    <link rel="stylesheet" href="styles/general.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-  </head>
-  <body class="body">
-    <div class="header">
-      <div class="logo">
-        <img class="logo-image" src="Group 1.png">
-        <div class="logo-name">
-          F&#237;sica Online
-        </div>
-      </div>
-      <div class="menu">
-        <a class="menu-guias" href="#guias" data-target="#guias">Gu&#237;as</a>
-        <a class="menu-simulaciones" href="#simulaciones" data-target="#simulaciones">Simulaciones</a>    
-      </div>
-      <button id="btn-modo" onclick="toggleModoOscuro()" class="modo-oscuro">Modo Oscuro</button>
-    </div>
-  <div class="main-body">
-      Esta p&#225;gina fue hecha con el motivo de que cualquiera pueda aprender f&#237;sica de preparatoria, sin importar que tanto conocimiento tenga en el tema, con gu&#237;as y simulaciones para facilitar el aprendizaje. Las gu&#237;as pueden llegar a ser &#250;tiles tanto para ex&#225;menes en tu preparatoria, ex&#225;menes de admisi&#243;n, e incluso si est&#225;s estudiando para una olimpiada, ya que estas tambi&#233;n tienen contenido de ex&#225;menes de olimpiada, como de ex&#225;menes nacionales, que si quieres checar m&#225;s a detalle, se encuentran en la p&#225;gina: <a href="https://smf.mx/programas/olimpiada-nacional-de-fisica/examenes/" target="_blank">https://smf.mx/programas/olimpiada-nacional-de-fisica/examenes/</a> 
-      <section id="guias">
-        <div class="guias">Gu&#237;as</div>
-        <div class="contenido">
-          Las gu&#237;as incluyen todo el contenido del temario de preparatoria, y te ense&#241;an los temas desde el principio, ya que asumen que nunca los hab&#237;as visto.
-        </div>
-        <div class="contenido">- Recomendaciones generales: <a href="Recomendaciones.pdf" target="_blank">Recomendaciones</a></div>
-        <div class="contenido">- Resoluci&#243;n de problemas: <a href="R-M.pdf" target="_blank">Resoluci&#243;n de problemas: Matem&#225;ticas</a>, <a href="R.pdf" target="_blank">Resoluci&#243;n de problemas</a></div>
-        <div class="contenido">- Mec&#225;nica: <a href="M-1.pdf" target="_blank">Mec&#225;nica 1</a>, <a href="M-2.pdf" target="_blank">Mec&#225;nica 2</a>, <a href="M-3.pdf" target="_blank">Mec&#225;nica 3</a></div>
-        <div class="contenido">- Termodin&#225;mica: <a href="T.pdf" target="_blank">Termodin&#225;mica</a></div>
-        <div class="contenido">- Electromagnetismo: <a href="E-1.pdf" target="_blank">Electromagnetismo 1</a></div>
-        <div class="contenido">- Ondas:</div>
-      </section>
-      <section id="simulaciones">
-        <div class="simulaciones">Simulaciones</div>
-        <div>
-          <div class="contenido">- Tiro parab&#243;lico: <a href="https://tiro-parabolico-k6ieapj2ifctappmcettewf.streamlit.app/" target="_blank">https://tiro-parabolico-k6ieapj2ifctappmcettewf.streamlit.app/</a></div>
-          <div class="contenido">- &#211;rbitas: <a href="https://orbitas-au2cuytxs3fxhwkajjpfca.streamlit.app/" target="_blank">https://orbitas-au2cuytxs3fxhwkajjpfca.streamlit.app/</a></div>
-          <div class="contenido">- Oscilaciones: <a href="https://movimiento-oscilatorio-mfcasuwappddhswyr45yxqt.streamlit.app/" target="_blank">https://movimiento-oscilatorio-mfcasuwappddhswyr45yxqt.streamlit.app/</a></div>
-        </div>
-      </section>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S5638GKE0W"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-S5638GKE0W');
+</script>
+<title>Física Online</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7fd;--card:#fff;--ink:#111a3d;--soft:#4d587c;--line:#d5ddf0;--blue:#2f4bea;--red:#e0454f}
+body.dark-mode{--bg:#0d1430;--card:#141d42;--ink:#eef1ff;--soft:#aab4d8;--line:#2a3566;--blue:#8c9eff;--red:#ff7b83}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Roboto,sans-serif;transition:background .4s,color .4s}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding:14px 6vw;background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;margin-right:auto}
+.logo img{height:34px}
+nav{display:flex;gap:24px}
+nav a{color:var(--ink);text-decoration:none;background:linear-gradient(var(--red),var(--red)) left bottom/0 2px no-repeat;transition:background-size .25s}
+nav a:hover{background-size:100% 2px}
+button{font:500 .9rem Roboto,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 16px;cursor:pointer}
+.hero{position:relative;min-height:70vh;display:flex;align-items:center;padding:60px 6vw;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero div{position:relative;max-width:620px;pointer-events:none;animation:entra .8s ease both}
+.hero a{pointer-events:auto}
+h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;margin-bottom:20px;text-shadow:0 0 18px var(--bg)}
+.hero p{color:var(--soft);text-shadow:0 0 10px var(--bg);margin-bottom:28px}
+.cta{display:inline-block;background:var(--blue);color:var(--bg);padding:13px 24px;border-radius:10px;text-decoration:none;font-weight:500;margin:0 10px 10px 0;transition:transform .2s}
+.cta:hover{transform:translateY(-3px)}
+section{max-width:980px;margin:auto;padding:64px 24px}
+h2{font-size:2.4rem;margin-bottom:12px}
+.intro{color:var(--soft);max-width:65ch;margin-bottom:32px}
+.fila{display:grid;grid-template-columns:240px 1fr;gap:12px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
+h3{font-size:1.25rem;font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 16px;text-decoration:none;color:var(--ink);transition:.2s}
+.links a:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
+.links span{color:var(--soft)}
+.sims{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.sim{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;color:var(--ink);transition:border-color .2s}
+.sim:hover,.sim:focus-visible{border-color:var(--blue)}
+.sim svg{width:100%;height:110px;fill:none;stroke:var(--line);stroke-width:2;margin-bottom:12px}
+.sim circle{fill:var(--red);stroke:none;offset-rotate:0deg;animation:recorre 3s linear infinite paused}
+.sim:hover circle,.sim:focus-visible circle{animation-play-state:running}
+footer{text-align:center;color:var(--soft);padding:40px 24px;border-top:1px solid var(--line)}
+@keyframes recorre{to{offset-distance:100%}}
+@keyframes entra{from{opacity:0;transform:translateY(24px)}}
+@media(max-width:640px){.fila{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><img src="Group 1.png" alt="" onerror="this.remove()">Física Online</div>
+  <nav><a href="#guias">Guías</a><a href="#simulaciones">Simulaciones</a></nav>
+  <button id="btn-modo">Modo Oscuro</button>
+</header>
+
+<main>
+<div class="hero">
+  <canvas aria-hidden="true"></canvas>
+  <div>
+    <h1>Aprende física de preparatoria desde cero</h1>
+    <p>Guías y simulaciones para tus exámenes de prepa, de admisión o para una olimpiada.</p>
+    <a class="cta" href="#guias">Ver las guías</a>
+    <a class="cta" href="#simulaciones">Probar simulaciones</a>
   </div>
-    <script>
-      const btnModo = document.getElementById('btn-modo');
-      if (localStorage.getItem('theme') === 'dark'){
-          document.body.classList.add('dark-mode');
-          btnModo.textContent = 'Modo Claro';
-      }
-      function toggleModoOscuro(){
-        document.body.classList.toggle('dark-mode');
-        const esOscuro = document.body.classList.contains('dark-mode');
-        localStorage.setItem('theme', esOscuro ? 'dark':'light');
-        btnModo.textContent = esOscuro ? 'Modo Claro' : 'Modo Oscuro';
-      }
-    </script>
-  </body>
+</div>
+
+<section id="guias">
+  <h2>Guías</h2>
+  <p class="intro">Incluyen todo el temario de preparatoria y enseñan cada tema desde el principio, como si nunca lo hubieras visto. También tienen contenido de exámenes de olimpiada, incluidos los nacionales, que puedes <a href="https://smf.mx/programas/olimpiada-nacional-de-fisica/examenes/" target="_blank">consultar en la SMF</a>.</p>
+  <div class="fila"><h3>Recomendaciones generales</h3><div class="links"><a href="Recomendaciones.pdf" target="_blank">Recomendaciones</a></div></div>
+  <div class="fila"><h3>Resolución de problemas</h3><div class="links"><a href="R-M.pdf" target="_blank">Matemáticas</a><a href="R.pdf" target="_blank">Resolución de problemas</a></div></div>
+  <div class="fila"><h3>Mecánica</h3><div class="links"><a href="M-1.pdf" target="_blank">Mecánica 1</a><a href="M-2.pdf" target="_blank">Mecánica 2</a><a href="M-3.pdf" target="_blank">Mecánica 3</a></div></div>
+  <div class="fila"><h3>Termodinámica</h3><div class="links"><a href="T.pdf" target="_blank">Termodinámica</a></div></div>
+  <div class="fila"><h3>Electromagnetismo</h3><div class="links"><a href="E-1.pdf" target="_blank">Electromagnetismo 1</a></div></div>
+  <div class="fila"><h3>Ondas</h3><div class="links"><span>Próximamente</span></div></div>
+</section>
+
+<section id="simulaciones">
+  <h2>Simulaciones</h2>
+  <p class="intro">Pasa el cursor para ver el movimiento y haz clic para abrir la simulación.</p>
+  <div class="sims">
+    <a class="sim" href="https://tiro-parabolico-k6ieapj2ifctappmcettewf.streamlit.app/" target="_blank">
+      <svg viewBox="0 0 200 100"><path d="M10 90 Q100 -60 190 90"/><circle r="7" style="offset-path:path('M10 90 Q100 -60 190 90')"/></svg>
+      <h3>Tiro parabólico</h3></a>
+    <a class="sim" href="https://orbitas-au2cuytxs3fxhwkajjpfca.streamlit.app/" target="_blank">
+      <svg viewBox="0 0 200 100"><ellipse cx="100" cy="50" rx="80" ry="38"/><circle cx="0" cy="0" r="7" style="offset-path:path('M20 50 A80 38 0 1 0 180 50 A80 38 0 1 0 20 50')"/><path d="M70 50h.1" style="stroke:var(--blue);stroke-width:18;stroke-linecap:round"/></svg>
+      <h3>Órbitas</h3></a>
+    <a class="sim" href="https://movimiento-oscilatorio-mfcasuwappddhswyr45yxqt.streamlit.app/" target="_blank">
+      <svg viewBox="0 0 200 100"><path d="M10 50 Q33 -10 55 50 T100 50 T145 50 T190 50"/><circle r="7" style="offset-path:path('M10 50 Q33 -10 55 50 T100 50 T145 50 T190 50')"/></svg>
+      <h3>Oscilaciones</h3></a>
+  </div>
+</section>
+</main>
+<footer>Física Online: cualquiera puede aprender física.</footer>
+
+<script>
+const btn = document.getElementById('btn-modo');
+function tema(oscuro){
+  document.body.classList.toggle('dark-mode', oscuro);
+  btn.textContent = oscuro ? 'Modo Claro' : 'Modo Oscuro';
+}
+tema(localStorage.getItem('theme') === 'dark');
+btn.onclick = () => {
+  const o = !document.body.classList.contains('dark-mode');
+  tema(o);
+  localStorage.setItem('theme', o ? 'dark' : 'light');
+  dibuja();
+};
+
+// Campo eléctrico: una carga negativa fija y una positiva que sigue al cursor
+const c = document.querySelector('canvas'), x = c.getContext('2d');
+let W, H, q = {x:0, y:0}, meta = {x:0, y:0}, activo = false;
+const calmado = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function medir(){
+  W = c.clientWidth; H = c.clientHeight;
+  const d = devicePixelRatio || 1;
+  c.width = W*d; c.height = H*d; x.setTransform(d,0,0,d,0,0);
+  meta = {x:W*.85, y:H*.3}; q = {...meta};
+  dibuja();
+}
+function dibuja(){
+  const css = getComputedStyle(document.body);
+  const azul = css.getPropertyValue('--blue'), rojo = css.getPropertyValue('--red');
+  const cargas = [{x:q.x, y:q.y, s:1}, {x:W*.7, y:H*.7, s:-1}];
+  x.clearRect(0,0,W,H);
+  x.strokeStyle = azul; x.lineWidth = 1.6;
+  for(let i=18; i<W; i+=34) for(let j=18; j<H; j+=34){
+    let ex = 0, ey = 0;
+    for(const k of cargas){
+      const dx = i-k.x, dy = j-k.y, r = Math.max(Math.hypot(dx,dy), 20);
+      ex += k.s*dx/r**3; ey += k.s*dy/r**3;
+    }
+    const a = Math.atan2(ey,ex), dx = Math.cos(a)*9, dy = Math.sin(a)*9;
+    x.globalAlpha = Math.min(.75, .15 + Math.hypot(ex,ey)*6000);
+    x.beginPath(); x.moveTo(i-dx, j-dy); x.lineTo(i+dx, j+dy);
+    x.lineTo(i+dx-Math.cos(a-.6)*5, j+dy-Math.sin(a-.6)*5); x.stroke();
+  }
+  x.globalAlpha = 1;
+  for(const k of cargas){
+    x.fillStyle = k.s > 0 ? rojo : azul;
+    x.beginPath(); x.arc(k.x,k.y,13,0,7); x.fill();
+    x.fillStyle = '#fff'; x.fillRect(k.x-6,k.y-1,12,2);
+    if(k.s > 0) x.fillRect(k.x-1,k.y-6,2,12);
+  }
+}
+function anima(t){
+  if(!activo && !calmado) meta = {x:W*(.8+.1*Math.cos(t/1800)), y:H*(.35+.18*Math.sin(t/1300))};
+  const dx = meta.x-q.x, dy = meta.y-q.y;
+  if(Math.abs(dx)+Math.abs(dy) > .3){ q.x += dx*.08; q.y += dy*.08; dibuja(); }
+  requestAnimationFrame(anima);
+}
+const hero = document.querySelector('.hero');
+hero.addEventListener('pointermove', e => {
+  const r = c.getBoundingClientRect();
+  meta = {x:e.clientX-r.left, y:e.clientY-r.top}; activo = true;
+});
+hero.addEventListener('pointerleave', () => activo = false);
+addEventListener('resize', medir);
+medir();
+requestAnimationFrame(anima);
+</script>
+</body>
 </html>
