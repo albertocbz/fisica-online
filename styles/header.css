@@ -27,9 +27,6 @@
 .logo img {
   width: 55px;
 }
-body.dark-mode .logo img {
-  filter: invert(1);
-}
 .menu{
   display: flex;
   gap: 15px;
