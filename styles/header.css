@@ -27,6 +27,17 @@
 .logo-image{
   width: 55px;
 }
+.logo-oscuro {
+  display: none;
+}
+
+body.dark-mode .logo-claro {
+  display: none;
+}
+
+body.dark-mode .logo-oscuro {
+  display: block;
+}
 .menu{
   display: flex;
   gap: 15px;
