@@ -26,17 +26,9 @@
 }
 .logo img {
   width: 55px;
-  display: block;
 }
-.logo-oscuro {
-  display: none;
-}
-
-body.dark-mode .logo-claro {
-  display: none;
-}
-body.dark-mode .logo-oscuro {
-  display: block;
+body.dark-mode .logo img {
+  filter: invert(1);
 }
 .menu{
   display: flex;
